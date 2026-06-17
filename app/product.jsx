@@ -13,7 +13,7 @@ window.SonaxProduct = {
   volume: '1 L',
   category: 'Exterior · Wash',
   tagline: 'pH-neutral high-foam shampoo for a streak-free wash that protects existing gloss and wax layers.',
-  image: null,
+  image: 'https://media.hygi.eu/339772/image/116295_zoom_0@2x.jpg?cache=7463c8014ee161e534a7c3a6558887ea',
   co2Total: 1.84,
   co2Scopes: [
     { label: 'Raw materials', value: 0.92, color: '#4b8ef5' },
