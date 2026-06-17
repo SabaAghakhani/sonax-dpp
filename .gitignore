@@ -1,0 +1,17 @@
+# User uploads (may contain binary/private files)
+uploads/
+
+# Browser thumbnail cache
+.thumbnail
+
+# Firebase (removed — using App Engine)
+.firebase/
+.firebaserc
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/settings.json
+*.swp
