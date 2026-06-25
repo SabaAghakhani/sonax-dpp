@@ -3,7 +3,7 @@
 // Edit this file to change what the presentation passport page shows.
 
 window.SonaxData = {
-  getLangs: () => ['en', 'de', 'ja', 'zh', 'es'],
+  getLangs: () => ['en', 'de', 'ja', 'zh', 'es', 'ar'],
 };
 
 window.SonaxProduct = {
